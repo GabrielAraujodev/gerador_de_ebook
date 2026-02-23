@@ -1,0 +1,9 @@
+google-generativeai
+fpdf2
+python-dotenv
+httpx
+Pillow
+pydantic
+nicegui
+EbookLib
+Markdown

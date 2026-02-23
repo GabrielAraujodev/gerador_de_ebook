@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pdf
+*.epub
+.agent/
+gtk3-runtime.exe
+temp_img_*
